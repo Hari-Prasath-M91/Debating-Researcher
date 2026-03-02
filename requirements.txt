@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/xpu
+torch
+torchvision
+torchaudio
+lightrag-hku
+openai
+langgraph
+langchain-core
+streamlit
+sentence-transformers
+PyPDF2
+nest_asyncio
